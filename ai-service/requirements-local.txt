@@ -1,0 +1,4 @@
+# Light install for trying the project on your computer (no TensorFlow).
+Flask==3.0.3
+Pillow==10.4.0
+numpy==1.26.4

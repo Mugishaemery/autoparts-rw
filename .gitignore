@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+*.log
+__pycache__/
+*.pyc
+# AI: keep only the built index (ai-service/data/index.npz). Reference and test photos stay on your computer.
+ai-service/reference_images/*/
+ai-service/test_images/*/
+
+.env
+.env.*

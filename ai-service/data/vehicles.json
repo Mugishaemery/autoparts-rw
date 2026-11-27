@@ -1,0 +1,92 @@
+[
+  {
+    "make": "Toyota",
+    "model": "Corolla",
+    "yearFrom": 2002,
+    "yearTo": 2008
+  },
+  {
+    "make": "Toyota",
+    "model": "Corolla",
+    "yearFrom": 2009,
+    "yearTo": 2013
+  },
+  {
+    "make": "Toyota",
+    "model": "Corolla",
+    "yearFrom": 2014,
+    "yearTo": 2019
+  },
+  {
+    "make": "Toyota",
+    "model": "Vitz",
+    "yearFrom": 2005,
+    "yearTo": 2010
+  },
+  {
+    "make": "Toyota",
+    "model": "Vitz",
+    "yearFrom": 2011,
+    "yearTo": 2019
+  },
+  {
+    "make": "Honda",
+    "model": "Fit",
+    "yearFrom": 2002,
+    "yearTo": 2008
+  },
+  {
+    "make": "Honda",
+    "model": "Fit",
+    "yearFrom": 2009,
+    "yearTo": 2013
+  },
+  {
+    "make": "Honda",
+    "model": "Fit",
+    "yearFrom": 2014,
+    "yearTo": 2020
+  },
+  {
+    "make": "Nissan",
+    "model": "Note",
+    "yearFrom": 2005,
+    "yearTo": 2012
+  },
+  {
+    "make": "Nissan",
+    "model": "Note",
+    "yearFrom": 2013,
+    "yearTo": 2020
+  },
+  {
+    "make": "Suzuki",
+    "model": "Swift",
+    "yearFrom": 2005,
+    "yearTo": 2010
+  },
+  {
+    "make": "Suzuki",
+    "model": "Swift",
+    "yearFrom": 2011,
+    "yearTo": 2017
+  },
+  {
+    "make": "Bajaj",
+    "model": "Boxer",
+    "yearFrom": 2010,
+    "yearTo": 2024
+  },
+  {
+    "make": "TVS",
+    "model": "HLX 125",
+    "yearFrom": 2012,
+    "yearTo": 2024
+  },
+  {
+    "make": "Honda",
+    "model": "ACE",
+    "yearFrom": 2015,
+    "yearTo": 2024
+  }
+]

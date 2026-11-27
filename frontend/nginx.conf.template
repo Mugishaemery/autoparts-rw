@@ -1,0 +1,55 @@
+# Serves the React app and forwards /api to the backend over Railway's PRIVATE network.
+# The browser only ever talks to ONE address (the frontend URL), so cookies are first-party and there is no CORS problem.
+
+include /etc/nginx/resolver.conf;   # written at start by docker-entrypoint.d/15-resolver.sh
+
+# Keep the real visitor IP (the backend's login rate limit needs it)
+map $http_x_forwarded_for $real_xff { default $http_x_forwarded_for; "" $remote_addr; }
+map $http_x_forwarded_proto $real_proto { default $http_x_forwarded_proto; "" $scheme; }
+
+server {
+    listen ${PORT};
+    listen [::]:${PORT};
+    server_name _;
+
+    root /usr/share/nginx/html;
+    index index.html;
+    client_max_body_size 6m;           # photo uploads (the backend also limits them to 5 MB)
+
+    gzip on;
+    gzip_min_length 1024;
+    gzip_types text/css application/javascript application/json image/svg+xml;
+
+    # API -> backend (private address, looked up at request time)
+    location /api/ {
+        set $backend "${BACKEND_URL}";
+        proxy_pass $backend$request_uri;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-For $real_xff;
+        proxy_set_header X-Forwarded-Proto $real_proto;
+        proxy_read_timeout 60s;
+    }
+
+    # Public health check of the PRIVATE AI service (read-only, no secrets): https://<site>/ai/health
+    location = /ai/health {
+        set $ai "${AI_HEALTH_URL}";
+        proxy_pass $ai/ai/health;
+        proxy_set_header Host $host;
+        proxy_read_timeout 30s;
+    }
+
+    # Built files have a hash in their name, so they can be cached for a year (fast repeat visits on slow 3G)
+    location /assets/ {
+        include /etc/nginx/security-headers.conf;
+        add_header Cache-Control "public, max-age=31536000, immutable" always;
+        try_files $uri =404;
+    }
+
+    # Every other address is a React page: send index.html
+    location / {
+        include /etc/nginx/security-headers.conf;
+        add_header Cache-Control "no-cache" always;
+        try_files $uri /index.html;
+    }
+}

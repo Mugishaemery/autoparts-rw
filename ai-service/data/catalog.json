@@ -1,0 +1,212 @@
+{
+  "90919-01253": {
+    "name": {
+      "en": "Spark plug set (4 pieces)",
+      "rw": "Bujiyi z'imodoka (4)"
+    },
+    "category": "Engine"
+  },
+  "13568-09130": {
+    "name": {
+      "en": "Timing belt kit",
+      "rw": "Umukandara wa moteri (timing belt) n'ibikoresho"
+    },
+    "category": "Engine"
+  },
+  "19200-RB0-003": {
+    "name": {
+      "en": "Water pump",
+      "rw": "Pompo y'amazi ya moteri"
+    },
+    "category": "Engine"
+  },
+  "11210-1HC0A": {
+    "name": {
+      "en": "Engine mount (right)",
+      "rw": "Igikoresho gifata moteri (iburyo)"
+    },
+    "category": "Engine"
+  },
+  "BXR-1130-PK": {
+    "name": {
+      "en": "Piston kit, standard size (motorcycle)",
+      "rw": "Piston n'impeta zayo (moto)"
+    },
+    "category": "Engine"
+  },
+  "04465-12592": {
+    "name": {
+      "en": "Front brake pad set",
+      "rw": "Amapadi ya feri y'imbere"
+    },
+    "category": "Brakes"
+  },
+  "45022-TF0-E00": {
+    "name": {
+      "en": "Front brake pad set",
+      "rw": "Amapadi ya feri y'imbere"
+    },
+    "category": "Brakes"
+  },
+  "53200-63J00": {
+    "name": {
+      "en": "Rear brake shoe set",
+      "rw": "Amasabo ya feri y'inyuma"
+    },
+    "category": "Brakes"
+  },
+  "43512-12550": {
+    "name": {
+      "en": "Front brake disc (one)",
+      "rw": "Disiki ya feri y'imbere (imwe)"
+    },
+    "category": "Brakes"
+  },
+  "MC-BS-125": {
+    "name": {
+      "en": "Brake shoe set (motorcycle)",
+      "rw": "Amasabo ya feri ya moto"
+    },
+    "category": "Brakes"
+  },
+  "48510-12A40": {
+    "name": {
+      "en": "Front shock absorber (one)",
+      "rw": "Amortiseri y'imbere (imwe)"
+    },
+    "category": "Suspension"
+  },
+  "48510-52A90": {
+    "name": {
+      "en": "Front shock absorber (one)",
+      "rw": "Amortiseri y'imbere (imwe)"
+    },
+    "category": "Suspension"
+  },
+  "51360-TF0-J01": {
+    "name": {
+      "en": "Lower control arm (left)",
+      "rw": "Ukuboko kwa suspansiyo (ibumoso)"
+    },
+    "category": "Suspension"
+  },
+  "54618-1HA0A": {
+    "name": {
+      "en": "Stabilizer link",
+      "rw": "Akuma gahuza sitabilizateri"
+    },
+    "category": "Suspension"
+  },
+  "MC-RS-PAIR": {
+    "name": {
+      "en": "Rear shock absorber pair (motorcycle)",
+      "rw": "Amortiseri y'inyuma ya moto (ebyiri)"
+    },
+    "category": "Suspension"
+  },
+  "NS60-45AH": {
+    "name": {
+      "en": "Car battery 12V 45Ah",
+      "rw": "Batiri y'imodoka 12V 45Ah"
+    },
+    "category": "Electrical"
+  },
+  "27060-0D190": {
+    "name": {
+      "en": "Alternator",
+      "rw": "Alternateri (itanga umuriro)"
+    },
+    "category": "Electrical"
+  },
+  "31200-RB0-004": {
+    "name": {
+      "en": "Starter motor",
+      "rw": "Moteri itangiza imodoka (starter)"
+    },
+    "category": "Electrical"
+  },
+  "22448-1HC0A": {
+    "name": {
+      "en": "Ignition coil",
+      "rw": "Koyili y'umuriro (ignition coil)"
+    },
+    "category": "Electrical"
+  },
+  "CDI-BXR-150": {
+    "name": {
+      "en": "CDI unit (motorcycle)",
+      "rw": "CDI y'umuriro wa moto"
+    },
+    "category": "Electrical"
+  },
+  "90915-YZZE1": {
+    "name": {
+      "en": "Oil filter",
+      "rw": "Akayunguruzo k'amavuta ya moteri"
+    },
+    "category": "Filters"
+  },
+  "15400-PLM-A02": {
+    "name": {
+      "en": "Oil filter",
+      "rw": "Akayunguruzo k'amavuta ya moteri"
+    },
+    "category": "Filters"
+  },
+  "16546-ED000": {
+    "name": {
+      "en": "Air filter",
+      "rw": "Akayunguruzo k'umwuka"
+    },
+    "category": "Filters"
+  },
+  "15410-80G00": {
+    "name": {
+      "en": "Fuel filter",
+      "rw": "Akayunguruzo ka lisansi"
+    },
+    "category": "Filters"
+  },
+  "87139-02090": {
+    "name": {
+      "en": "Cabin air filter",
+      "rw": "Akayunguruzo k'umwuka wo mu modoka"
+    },
+    "category": "Filters"
+  },
+  "81150-52B60": {
+    "name": {
+      "en": "Headlight (left)",
+      "rw": "Itara ry'imbere (ibumoso)"
+    },
+    "category": "Body"
+  },
+  "87910-12B70": {
+    "name": {
+      "en": "Side mirror (right)",
+      "rw": "Indorerwamo yo ku ruhande (iburyo)"
+    },
+    "category": "Body"
+  },
+  "71711-72M00": {
+    "name": {
+      "en": "Front bumper",
+      "rw": "Pare-chocs y'imbere (bumper)"
+    },
+    "category": "Body"
+  },
+  "80607-1HA0A": {
+    "name": {
+      "en": "Front door handle",
+      "rw": "Ikiganza cy'umuryango w'imbere"
+    },
+    "category": "Body"
+  },
+  "HL-ACE-125": {
+    "name": {
+      "en": "Headlamp assembly (motorcycle)",
+      "rw": "Itara ry'imbere rya moto"
+    },
+    "category": "Body"
+  }
+}

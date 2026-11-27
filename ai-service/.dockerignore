@@ -1,0 +1,6 @@
+reference_images
+test_images
+tests
+__pycache__
+*.pyc
+.env
